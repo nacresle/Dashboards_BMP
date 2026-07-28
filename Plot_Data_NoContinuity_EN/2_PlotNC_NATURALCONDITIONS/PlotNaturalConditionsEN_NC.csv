@@ -1,6 +1,6 @@
 "Estadillo","lng","lat","ClaIFN3","SubclaseIFN3","ClaIFN4","SubclaseIFN4","Altitude_m","FuelModel","Aspect","Slope","Exposure","Stoniness","Texture","BioRigion","OrganicMatter","SoilpH","SoilType"
 22,-4.898488,42.857966,"A","4","A","1",1574,5,290,63,"Shady slope","Stony","Loam texture","Atlantic","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-23,-4.898212,42.848966,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+23,-4.898212,42.848966,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 24,-4.88538975,42.84937112,"A","1","A","1",1375,7,305,55,"Shady slope","Slightly stony","Clay texture","Atlantic","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 25,-4.861516,42.849569,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 50,-4.56981941,42.92601198,NA,NA,"A","4",1466,5,290,60,"Sunny slope","Stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
@@ -14,13 +14,13 @@
 62,-4.740199,42.887497,"A","4","A","1",1374,8,200,39,"Shady slope","Slightly stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 67,-4.544335,42.890308,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 68,-4.85072573,42.87624031,NA,NA,"A","1",1442,7,247,49,"Sunny slope","Stony","Sandy texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-70,-4.764423,42.878121,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+70,-4.764423,42.878121,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 71,-4.752185,42.878309,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-73,-4.715468,42.878866,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+73,-4.715468,42.878866,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 77,-4.8501191,42.8678215,NA,NA,"A","4C",1251,7,340,39,"Sunny slope","Very stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 79,-4.764167,42.86912,"A","4","A","1",1489,5,225,24,"Shady slope","Slightly stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 80,-4.75193,42.869308,"A","4","A","1",1851,5,24,26,"Shady slope","Very stony","Loam texture","Atlantic","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-81,-4.715219,42.869864,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+81,-4.715219,42.869864,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 82,-4.702981,42.870047,"A","4","A","1",1561,7,180,20,"Shady slope","Stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 89,-4.568364,42.871971,"A","4","A","1",1182,5,22,36,"Shady slope","Stony","Loam texture","Atlantic","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 91,-4.543886,42.872304,"A","1","A","1",1199,6,175,62,"Shady slope","Very stony","Loam texture","Atlantic","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
@@ -64,7 +64,7 @@
 201,-4.871033,42.759364,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 202,-4.882975,42.750164,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 204,-4.894913,42.740962,"A","3E","A","1",1150,7,368,24,"Sunny slope","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-206,-4.870492,42.741363,"A","1",NA,NA,1152,11,10,3,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
+206,-4.870492,42.741363,"A","1","A","1",1152,11,10,3,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 207,-4.894639,42.731961,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 208,-4.88243,42.732163,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 209,-4.882158,42.723162,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -73,7 +73,7 @@
 216,-4.88107,42.68716,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 218,-4.856669,42.687558,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 220,-4.892724,42.668957,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-223,-4.835453,42.79596,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+223,-4.835453,42.79596,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 224,-4.786564,42.796734,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 231,-4.602519,42.772443,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 233,-4.54141932,42.77362686,NA,NA,"A","1",1131,4,45,6,"All exposures","Slightly stony","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
@@ -139,15 +139,15 @@
 343,-4.393978,42.739151,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 344,-4.296268,42.740299,"A","4","A","1",913,5,183,8,"All exposures","No stoniness","Sandy texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 346,-4.210767,42.741235,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-351,-4.405581,42.711994,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+351,-4.405581,42.711994,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 353,-4.259079,42.713698,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 355,-4.405378,42.702991,"A","4C","A","1",959,7,285,22,"Sunny slope","Slightly stony","Sandy texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 356,-4.28330905,42.704489,NA,NA,"A","4",881,4,192,41,"Shady slope","No stoniness","Sandy texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 357,-4.271104,42.70456,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-358,-4.246689,42.704828,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+358,-4.246689,42.704828,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 359,-4.319741,42.695004,"A","1","A","4",989,11,1,26,"Shady slope","Slightly stony","Loam texture","Mediterranean","Moderately humic","Neutral (pH = 7)","Limestone soil"
 361,-4.50259,42.683746,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-362,-4.35616,42.685574,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+362,-4.35616,42.685574,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 364,-4.331754,42.68586,"A","4","A","1",965,11,270,2,"All exposures","Stony","Clay texture","Mediterranean","Moderately humic","Neutral (pH = 7)","Limestone soil"
 366,-4.295144,42.68628,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 369,-4.294957,42.677277,"A","4","A","1",895,4,140,52,"Sunny slope","Slightly stony","Loam texture","Mediterranean","Moderately humic","Neutral (pH = 7)","Limestone soil"
@@ -157,12 +157,12 @@
 387,-4.867522,42.642356,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 388,-4.891632,42.632955,"A","1","A","4",1068,11,160,3,"All exposures","Slightly stony","Sandy texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 389,-4.879442,42.633156,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-391,-4.855063,42.633553,NA,NA,"A","1",1053,11,385,2,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
+391,-4.855063,42.633553,"A","3C","A","1",1053,11,385,2,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 392,-4.89115871,42.6236709,NA,NA,"A","1",1059,11,0,6,"All exposures","Slightly stony","Sandy texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 393,-4.879171,42.624155,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 394,-4.866984,42.624354,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 395,-4.891087,42.614953,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-397,-4.866715,42.615353,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+397,-4.866715,42.615353,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 399,-4.890814,42.605953,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 400,-4.87863,42.606153,"A","4","A","1",1035,6,235,2,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Limestone soil"
 401,-4.854261,42.60655,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -199,7 +199,7 @@
 451,-4.720718,42.626645,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 455,-4.562246,42.628916,"A","4","A","1",995,5,102,9,"All exposures","No stoniness","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 456,-4.550055,42.629082,"A","4","A","1",1013,5,290,11,"Sunny slope","Slightly stony","Loam texture","Mediterranean","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-457,-4.757033,42.617089,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+457,-4.757033,42.617089,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 459,-4.635154,42.618893,"A","4","A","1",1027,4,138,21,"Shady slope","Stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 460,-4.57421,42.619747,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 462,-4.549832,42.62008,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -215,9 +215,9 @@
 481,-4.536978,42.593237,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 483,-4.548939,42.58407,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 484,-4.536757,42.584234,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-485,-4.573077,42.574736,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+485,-4.573077,42.574736,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 488,-4.524355,42.575395,"A","4","A","4",981,11,125,23,"Sunny slope","Slightly stony","Clay texture","Mediterranean","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-489,-4.718985,42.563634,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+489,-4.718985,42.563634,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 491,-4.560672,42.5659,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 492,-4.536315,42.56623,"A","4","A","1",951,5,200,27,"Shady slope","Slightly stony","Loam texture","Mediterranean","Highly humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 493,-4.524136,42.566392,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -238,7 +238,7 @@
 521,-4.501507,42.638734,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 523,-4.4647083,42.63931106,NA,NA,"A","1",981,6,10,12,"Shady slope","Slightly stony","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 524,-4.476907,42.630048,"A","3E","A","1",952,4,148,10,"All exposures","Slightly stony","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-526,-4.464505,42.621202,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+526,-4.464505,42.621202,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 531,-4.512392,42.584559,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 535,-4.475632,42.576033,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 538,-4.414725,42.576801,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -256,13 +256,13 @@
 559,-4.486317,42.512856,"A","1","A","4",895,11,385,11,"All exposures","No stoniness","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 560,-4.474148,42.513014,"A","4C","A","1",918,5,120,21,"Shady slope","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 562,-4.291605,42.515217,"A","4","A","1",879,9,0,17,"Shady slope","No stoniness","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-563,-4.510437,42.503536,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+563,-4.510437,42.503536,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 564,-4.49827,42.503695,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 566,-4.874855,42.480141,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 567,-4.862695,42.480339,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 568,-4.874586,42.47114,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 569,-4.874317,42.462139,"A","4","A","1",953,5,180,1,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-570,-4.862161,42.462337,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+570,-4.862161,42.462337,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 571,-4.886203,42.452939,"A","4","A","1",946,5,250,2,"All exposures","No stoniness","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 572,-4.874049,42.453138,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 573,-4.861894,42.453336,"A","1","A","1",944,6,280,2,"All exposures","Slightly stony","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
@@ -272,7 +272,7 @@
 579,-4.896729,42.398732,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 580,-4.871905,42.381129,"A","1","A","4",922,5,85,2,"All exposures","No stoniness","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 582,-4.8508,42.489538,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-584,-4.55888,42.493881,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+584,-4.55888,42.493881,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 585,-4.850534,42.480536,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 586,-4.570819,42.484713,"A","1","A","1",948,5,380,16,"Shady slope","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 587,-4.558656,42.484879,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -285,7 +285,7 @@
 605,-4.834958,42.363716,"A","4",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 608,-4.834696,42.354714,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 611,-4.822299,42.345906,"A","1","A","1",895,6,150,2,"All exposures","Slightly stony","Loam texture","Mediterranean","Moderately humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
-613,-4.400731,42.495924,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+613,-4.400731,42.495924,"A","3C",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 616,-4.473514,42.486005,"A","1","A","4",877,6,10,3,"All exposures","Slightly stony","Loam texture","Mediterranean","Low humic","Moderately acidic (5 < pH < 6)","Siliceous soil"
 621,-4.412289,42.468765,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 624,-4.326973,42.460779,"A","1",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
